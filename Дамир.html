@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>С 8 Марта!</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg,#d6070e,#7b019d);
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 40px;
+        }
+
+        .gallery img {
+            margin: 10px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 200px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .surprise-btn {
+            margin: 30px;
+            padding: 10px 20px;
+            font-size: 18px;
+        }
+
+        .surprise {
+            opacity: 0;
+            font-size: 24px;
+            transition: 0.5s;
+        }
+
+        .surprise-btn:hover + .surprise {
+            opacity: 1;
+        }
+    </style>
+</head>
+<bady>
+    <header>
+        <h1> С 8 марта </h1>
+        <p> спасибо за заботу, любовь и поддержку </p>
+        </header>
+<section class="gallery">
+</section>
+<section class="cards">
+
+         <div class="card">
+         <h3>Мама</h3>
+         <p>Ты всегда рядом</p>
+         </div>
+
+         <div class="card">
+         <h3>сестра</h3>
+         <p>Ты всегда рядом</p>
+         </div>
+
+         <div class="card">
+         <h3>Бабушка</h3>
+         <p>Ты всегда рядом</p>
+         </div>
+
+         <button class="surprise-btn">Открыть сюрприз</button>
+
+<div class="surprise">
+    🌷 Ты самая лучшая! 🌷
+</div>
+
+</body>
+</html>
+
